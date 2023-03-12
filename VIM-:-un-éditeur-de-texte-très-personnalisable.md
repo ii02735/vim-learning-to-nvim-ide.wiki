@@ -42,6 +42,7 @@ VIM décline ses fonctionnalités à l'aide de ***combinaisons de touches***. Fo
 | ------------- | ------------- |
 | <kbd>y</kbd> | **Copier** |
 | <kbd>y</kbd> + x | **Copier la ligne actuelle avec les *x* lignes suivantes** |
+| <kbd>y</kbd> + x + <kbd>w</kbd> | **Copier *x* mots depuis la position du curseur** |
 | <kbd>p</kbd> | **Coller** |
 
 ##### Étendre la copie
