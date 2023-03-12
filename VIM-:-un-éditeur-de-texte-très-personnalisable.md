@@ -1,17 +1,15 @@
-**VIM** est un éditeur de texte que l'on peut facilement installer sur des systèmes UNIX mais aussi sur Windows.
+**VIM** est un éditeur de tente que l'on peut facilement installer sur des systèmes UNIn mais aussi sur Windows.
 
-Sa particularité est qu'il est **très personnalisable**, à tel point que l'on p
-eut **construire un outil de développement (IDE)**.
+Sa particularité est qu'il est **très personnalisable**, à tel point que l'on peut **construire un outil de développement (IDE)**.
 
 VIM décline ses fonctionnalités à l'aide de ***combinaisons de touches***. Fonctionnant à l'origine *sans souris*, il est nécessaire à l'utilisateur de connaître une suite de combinaisons pour **naviguer dans son code**.
 
 ## Les combinaisons de base
 
-### Pour naviguer
+### Pour naviguer (*motion*)
 
 | Combinaison  | Signification |
 | ------------- | ------------- |
-| <kbd>:</kbd> | Exécution d'une commande : fournit un interpréteur pour exécuter des commandes
 | <kbd>h</kbd> | Reculer le curseur (le bouger à gauche) |
 | <kbd>l</kbd> | Avancer le curseur (le bouger à droite) |
 | <kbd>j</kbd> | Descendre le curseur |
@@ -41,8 +39,6 @@ VIM décline ses fonctionnalités à l'aide de ***combinaisons de touches***. Fo
 | Combinaison  | Signification |
 | ------------- | ------------- |
 | <kbd>y</kbd> | **Copier** |
-| <kbd>y</kbd> + x | **Copier la ligne actuelle avec les *x* lignes suivantes** |
-| <kbd>y</kbd> + x + <kbd>w</kbd> | **Copier *x* mots depuis la position du curseur** |
 | <kbd>p</kbd> | **Coller** |
 
 ##### Étendre la copie
@@ -56,9 +52,8 @@ VIM décline ses fonctionnalités à l'aide de ***combinaisons de touches***. Fo
 | Combinaison  | Signification |
 | ------------- | ------------- |
 | <kbd>d</kbd> + <kbd>d</kbd> | Suppression de la ligne actuelle |
-| <kbd>d</kbd> + x + <kbd>j</kbd> | Suppression de la ligne actuelle, avec **les x lignes suivantes** |
 | <kbd>d</kbd> + <kbd>w</kbd> | Suppression **d'un mot** |
-| <kbd>d</kbd> + x + <kbd>w</kbd> | Suppression **de *x* mots** |
+
 
 #### Annuler / Revenir
 
@@ -67,8 +62,30 @@ VIM décline ses fonctionnalités à l'aide de ***combinaisons de touches***. Fo
 | <kbd>u</kbd> | *Undo* : revenir à l'action précédente |
 | <kbd>CTRL</kbd> + <kbd>R</kbd> | *Redo* : revenir à l'action suivante |
 
+## La formule pour effectuer des combinaisons
 
+### *Command* + *Count* + *Motion*
 
+- Command : fait référence à une touche pour manipuler une ligne
+- Count : fait référence au **nombre d'éléments**
+- Motion : fait référence au **mouvement du curseur** (se référer aux touches pour la navigation ci-dessus)
 
+### Exemples (non exhaustifs, il en existe encore d'autres)
+
+#### Pour la commande de *copier/coller*
+
+| Combinaison  | Signification |
+| ------------- | ------------- |
+| <kbd>y</kbd> + n | **Copier la ligne actuelle avec les *n* lignes suivantes** |
+| <kbd>y</kbd> + n + <kbd>w</kbd> | **Copier *n* mots depuis la position du curseur** |
+
+Un autre exemple, si l'on souhaite copier les 3 lignes du dessus : <kbd>y</kbd> + 3 + <kbd>k</kbd>
+
+#### Pour la commande de *suppression* : 
+
+| Combinaison  | Signification |
+| ------------- | ------------- |
+| <kbd>d</kbd> + n + <kbd>j</kbd> | Suppression de la ligne actuelle, avec **les n lignes suivantes** |
+| <kbd>d</kbd> + n + <kbd>w</kbd> | Suppression **de *n* mots** |
 
 
