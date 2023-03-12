@@ -23,4 +23,5 @@ Voici un ensemble de combinaisons de touches pour justement **accélérer sa nav
 | <kbd>T</kbd> + un caractère | Idem qu'au dessus, mais regarde **derrière / ce qu'il y a avant le curseur** |
 
 Pour se rendre à **l'occurrence de caractère suivante** : <kbd>;</kbd>
+
 Pour se rendre à **l'occurrence de caractère précédente** : <kbd>,</kbd>
