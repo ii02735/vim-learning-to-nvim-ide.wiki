@@ -79,7 +79,7 @@ VIM décline ses fonctionnalités à l'aide de ***combinaisons de touches***. Fo
 | <kbd>y</kbd> + n | **Copier la ligne actuelle avec les *n* lignes suivantes** |
 | <kbd>y</kbd> + n + <kbd>w</kbd> | **Copier *n* mots depuis la position du curseur** |
 
-Un autre exemple, si l'on souhaite copier les 3 lignes du dessus : <kbd>y</kbd> + 3 + <kbd>k</kbd>
+Un autre exemple, si l'on souhaite copier les 3 lignes du dessus (avec la ligne actuelle = 4 lignes copiées en tout) : <kbd>y</kbd> + 3 + <kbd>k</kbd>
 
 #### Pour la commande de *suppression* : 
 
