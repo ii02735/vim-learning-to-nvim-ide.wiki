@@ -23,8 +23,8 @@ VIM décline ses fonctionnalités à l'aide de ***combinaisons de touches***. Fo
 
 | Combinaison  | Signification |
 | ------------- | ------------- |
-| <kbd>i</kbd> | Mode insertion : démarre le mode d'insertion (pour écrire), le curseur sera **mis à gauche**|
-| <kbd>a</kbd> | Mode insertion : démarre le mode d'insertion (pour écrire), le curseur sera **mis à droite**|
+| <kbd>i</kbd> | Mode insertion : démarre le mode d'insertion (pour écrire), l'écriture **commencera à gauche**|
+| <kbd>a</kbd> | Mode insertion : démarre le mode d'insertion (pour écrire), l'écriture **commencera à droite, utile pour poursuivre un mot**|
 | <kbd>v</kbd>  | Mode visuel : sélectionne plusieurs blocs |
 | <kbd>SHIFT</kbd> + <kbd>v</kbd> | Mode visuel avec ligne : sélectionne plusieurs blocs de lignes |
 | <kbd>d</kbd> + <kbd>d</kbd> | Suppression de la ligne actuelle |
