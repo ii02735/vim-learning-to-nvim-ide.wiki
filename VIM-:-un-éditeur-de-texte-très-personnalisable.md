@@ -21,17 +21,53 @@ VIM décline ses fonctionnalités à l'aide de ***combinaisons de touches***. Fo
 
 ### Pour manipuler les lignes
 
+#### Insérer des lignes
+
 | Combinaison  | Signification |
 | ------------- | ------------- |
-| <kbd>i</kbd> | Mode insertion : démarre le mode d'insertion (pour écrire), l'écriture **commencera à gauche**|
-| <kbd>a</kbd> | Mode insertion : démarre le mode d'insertion (pour écrire), l'écriture **commencera à droite, utile pour poursuivre un mot**|
+| <kbd>i</kbd> | Mode insertion (*prepend*) : démarre le mode d'insertion (pour écrire), l'écriture **commencera à gauche**|
+| <kbd>a</kbd> | Mode insertion (*append*) : démarre le mode d'insertion (pour écrire), l'écriture **commencera à droite, utile pour poursuivre un mot**|
+| <kbd>o</kbd> | Mode insertion (*new line*) : démarre le mode d'insertion sur **une nouvelle ligne**|
+
+#### Sélectionner un ensemble de lignes
+
+| Combinaison  | Signification |
+| ------------- | ------------- |
 | <kbd>v</kbd>  | Mode visuel : sélectionne plusieurs blocs |
 | <kbd>SHIFT</kbd> + <kbd>v</kbd> | Mode visuel avec ligne : sélectionne plusieurs blocs de lignes |
+
+#### Copier/Coller du contenu
+
+| Combinaison  | Signification |
+| ------------- | ------------- |
+| <kbd>y</kbd> | **Copier** |
+| <kbd>y</kbd> + x | **Copier la ligne actuelle avec les *x* lignes suivantes** |
+| <kbd>p</kbd> | **Coller** |
+
+##### Étendre la copie
+
+- *Append* : <kbd>v</kbd> puis après avoir sélectionné son bloc, <kbd>y</kbd> pour copier et, coller avec <kbd>p</kbd>. Le contenu sera collé **à la suite de la ligne où l'on se trouve**.
+
+- *Append line* : <kbd>CTRL</kbd> + <kbd>R</kbd> + <kbd>v</kbd> puis après avoir sélectionné son bloc, <kbd>y</kbd> pour copier et, coller avec <kbd>p</kbd>. Le contenu sera collé **sur une nouvelle ligne**.
+
+#### Supprimer du contenu
+
+| Combinaison  | Signification |
+| ------------- | ------------- |
 | <kbd>d</kbd> + <kbd>d</kbd> | Suppression de la ligne actuelle |
 | <kbd>d</kbd> + x + <kbd>j</kbd> | Suppression de la ligne actuelle, avec **les x lignes suivantes** |
 | <kbd>d</kbd> + <kbd>w</kbd> | Suppression **d'un mot** |
 | <kbd>d</kbd> + x + <kbd>w</kbd> | Suppression **de *x* mots** |
+
+#### Annuler / Revenir
+
+| Combinaison  | Signification |
+| ------------- | ------------- |
 | <kbd>u</kbd> | *Undo* : revenir à l'action précédente |
 | <kbd>CTRL</kbd> + <kbd>R</kbd> | *Redo* : revenir à l'action suivante |
+
+
+
+
 
 
