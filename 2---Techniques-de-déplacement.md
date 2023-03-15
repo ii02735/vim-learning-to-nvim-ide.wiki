@@ -34,5 +34,10 @@ Pour rappel, la formule étant ***Command* + *Count* + *Motion***
 - **Supprimer ce qu'il y a *AVANT un caractère indiqué*** : <kbd>d</kbd> + <kbd>T</kbd> + un caractère
 - **Supprimer ce qu'il y a *après un caractère indiqué*** : <kbd>d</kbd> + <kbd>t</kbd> + un caractère
 
+Les formules suivantes sont spéciales, car <kbd>_</kbd> et <kbd>$</kbd> indiquent implicitement le nombre de caractères (occurrences). Nous n'avons pas besoin de préciser de comptage ici.
+
+- ***Sélectionner* le reste de la ligne à partir du curseur** : <kbd>v</kbd> + <kbd>$</kbd>
+- ***Sélectionner* le reste de la ligne *avant* le curseur** : <kbd>v</kbd> + <kbd>_</kbd>
+
 **Attention :** ces commandes supprimeront tout ce qui se trouve **jusqu'à ce qu'à la fin d'un mot ou à l'apparition d'une nouvelle occurrence !**
 
