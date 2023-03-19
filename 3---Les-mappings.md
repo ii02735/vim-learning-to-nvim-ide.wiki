@@ -44,8 +44,7 @@ Si on reprend notre exemple si dessus, notre mapping se présente de la manière
 
 ```vim
 nmap sh i#/bin/sh <CR>
-``
-
+```
 ## Le mode récursif et non récursif
 
 Les mapping peuvent être utilisés **récursivement.**
