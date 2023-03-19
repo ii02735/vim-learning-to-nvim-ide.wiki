@@ -32,7 +32,7 @@ Voici un exemple où l'on souhaite insérer un shebang pour un fichier de script
 :nmap sh i#!/bin/sh <CR>
 ```
 
-On préfixe l'action avec `i` pour dire que c'est une action qui va insérer une ligne.
+On préfixe l'action avec `i` pour **déclencher le mode insertion**, pour écrire `#!/bin/sh`.
 Le groupe de caractère `<CR>` représente un **retour chariot**.
 
 **Attention :** le mapping ne sera actif que pour la **session vim en cours**. Ainsi, à la fermeture de l'éditeur, ce mapping sera perdu.
@@ -68,3 +68,47 @@ Si on souhaite avoir les mappings qui existent pour le mode normal, nous allons 
 ```vim
 :nmap
 ```
+
+### Exemple de récursivité
+
+Nous souhaitons que la touche <kbd>b</kbd> produise l'insertion de 3 caractères `a`.
+
+On peut rédiger ce raccourci en mode normal ou insertion.
+**Attention :** si l'on décide d'opter pour le mode insertion, la touche <kbd>b</kbd> n'écrira plus le caractère `b`, mais 3 caractères `a`.
+
+- **En mode normal**
+
+```vim
+:nmap b iaaa
+``` 
+
+- **En mode insertion** : rappel, il faut d'abord passer en mode insertion (<kbd>i</kbd>) avant de saisir la combinaison, ici <kbd>b</lbd>
+
+```vim
+:imap b aaa
+```
+
+Maintenant, on décide d'appliquer un nouveau mapping où en appuyant sur la touche <kbd>a</kbd>, on souhaite avoir 3 caractères `c` : 
+
+- **En mode normal**
+
+```vim
+:nmap a iccc
+``` 
+
+- **En mode insertion**
+
+```vim
+:imap a ccc
+```
+
+En mode insertion nous allons remarquer qu'en appuyant sur la touche <kbd>b</kbd>, nous allons avoir **9 caractères `c`**.
+Car le mapping `imap b aaa` est précisé comme étant récursif, ainsi notre second mapping va **réutiliser notre premier mapping** : 
+
+- `:imap b aaa` : pour b, cela va écrire 3 a
+- `:imap a ccc` pour a, va écrire 3 c. Mais comme le premier mapping est **récursif, cela va l'affecter** : pour b, cela va écrire **3 x 3c = 9 c**.
+
+Pour éviter que le second mapping réutilise le premier, il faut que le premier soit précisé comme **non récursif** : 
+
+- `:inoremap b aaa` : pour b, cela va écrire 3 a, et ne peut être réutilisé par les autres mappings.
+- `:imap a ccc` pour a, va écrire 3 c.
