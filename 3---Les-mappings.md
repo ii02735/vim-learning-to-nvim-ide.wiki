@@ -35,6 +35,17 @@ Voici un exemple où l'on souhaite insérer un shebang pour un fichier de script
 On préfixe l'action avec `i` pour dire que c'est une action qui va insérer une ligne.
 Le groupe de caractère `<CR>` représente un **retour chariot**.
 
+**Attention :** le mapping ne sera actif que pour la **session vim en cours**. Ainsi, à la fermeture de l'éditeur, ce mapping sera perdu.
+Pour le rendre persistant, il faut la rédiger dans le fichier de configuration `.vimrc` comme présenté ci-dessous.
+
+- Depuis le **fichier de configuration `.vimrc`** (qui devrait être créé **dans le répertoire personnel**)
+
+Si on reprend notre exemple si dessus, notre mapping se présente de la manière suivante : 
+
+```vim
+nmap sh i#/bin/sh <CR>
+``
+
 ## Le mode récursif et non récursif
 
 Les mapping peuvent être utilisés **récursivement.**
