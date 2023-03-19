@@ -9,7 +9,7 @@ Nous pouvons créer des **raccourcis** pour simplifier l'utilisation de certaine
 - Le mode insertion (lorsqu'on souhaite écrire du texte)
 - Le mode visuel (avec <kbd>v</kbd>)
 - Le mode sélection (qui est comme le mode visuel, mais plus restreint : il n'est pas grandement utilisé)
-- Le mode commande (avec <kbd>:</kbd> puis ensuite on saisit une commande)
+- Le mode commande (avec <kbd>:</kbd> puis ensuite on saisit une commande, et on appuie sur **entrée** pour qu'elle soit appliquée)
 
 Pour chacun des modes, on peut appliquer des **mapping**.
 
