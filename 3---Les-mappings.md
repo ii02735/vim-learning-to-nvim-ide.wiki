@@ -20,7 +20,20 @@ C'est à dire que certains mappings, ne pourront fonctionner **que si l'on se tr
 
 Il existe 2 manières d'appliquer un mapping.
 
-Directement depuis VIM
+- **Directement depuis VIM** : on rentre dans le **mode commande** avec <kbd>:</kbd> puis on saisit le type de mapping souhaité : 
+
+```vim
+:nmap <combinaison souhaitée> <action à réaliser>
+```
+
+Voici un exemple où l'on souhaite insérer un shebang pour un fichier de script shell. On décide d'associer cette action à la combinaison <kbd>s</kbd> + <kbd>h</kbd> : 
+
+```vim
+:nmap sh i#!/bin/sh <CR>
+```
+
+On préfixe l'action avec `i` pour dire que c'est une action qui va insérer une ligne.
+Le groupe de caractère `<CR>` représente un **retour chariot**.
 
 ## Le mode récursif et non récursif
 
@@ -37,3 +50,11 @@ C'est à dire, qu'un mapping peut être réutilisé dans un autre.
 |  `vmap`  |  `vnoremap`  | Visuel
 |  `smap`  |  `snoremap`  | Sélection
 |  `cmap`  |  `cnoremap`  | Commande (<kbd>:</kbd>)
+
+Il est possible d'avoir la liste des **mappings existants** pour chaque mode, en saisissant le type de mapping en mode commande.
+
+Si on souhaite avoir les mappings qui existent pour le mode normal, nous allons saisir la commande suivante : 
+
+```vim
+:nmap
+```
