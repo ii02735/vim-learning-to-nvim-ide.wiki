@@ -1,1 +1,0 @@
-- [coc.nvim](https://github.com/neoclide/coc.nvim) : un plugin d'autocomplétion performant et asynchrone
